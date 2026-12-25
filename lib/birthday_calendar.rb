@@ -51,6 +51,9 @@ class BirthdayCalendar
       calendar = BirthdayCalendar.new(name)
       calendar.generate_ical_file(dist_dir)
     end
+
+    # Output the same content as stage.ics for backward compatibility
+    FileUtils.cp("#{dist_dir}/stage.ics", "#{dist_dir}/dancing_star.ics")
   end
 
   # @param dist_dir [String]
