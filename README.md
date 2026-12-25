@@ -10,7 +10,7 @@ icalのURLをGoogleカレンダーなどに登録することで、自分のカ�
 
 * プリキュア : https://sue445.github.io/precure-birthday-calendar/precure.ics
 * プリキュアのサブキャラ : https://sue445.github.io/precure-birthday-calendar/sub_characters.ics
-* Dancing☆Starプリキュア : https://sue445.github.io/precure-birthday-calendar/stage.ics
+* 舞台男子プリキュア : https://sue445.github.io/precure-birthday-calendar/stage.ics
 
 ## 誕生日の編集方法
 [rubicure](https://github.com/sue445/rubicure) のデータからicsを自動生成します。
