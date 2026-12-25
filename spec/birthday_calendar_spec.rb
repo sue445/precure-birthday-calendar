@@ -16,7 +16,7 @@ RSpec.describe BirthdayCalendar do
 
       expect(temp_dir_path.join("precure.ics")).to be_exist
       expect(temp_dir_path.join("sub_characters.ics")).to be_exist
-      expect(temp_dir_path.join("dancing_star.ics")).to be_exist
+      expect(temp_dir_path.join("stage.ics")).to be_exist
     end
   end
 

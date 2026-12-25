@@ -10,11 +10,11 @@ icalのURLをGoogleカレンダーなどに登録することで、自分のカ�
 
 * プリキュア : https://sue445.github.io/precure-birthday-calendar/precure.ics
 * プリキュアのサブキャラ : https://sue445.github.io/precure-birthday-calendar/sub_characters.ics
-* Dancing☆Starプリキュア : https://sue445.github.io/precure-birthday-calendar/dancing_star.ics
+* 舞台男子プリキュア : https://sue445.github.io/precure-birthday-calendar/stage.ics
 
 ## 誕生日の編集方法
 [rubicure](https://github.com/sue445/rubicure) のデータからicsを自動生成します。
 
-rubicureに載っていないキャラの誕生日は [config/sub_characters.yml](config/sub_characters.yml) と [config/dancing_star.yml](config/dancing_star.yml) を編集してください
+rubicureに載っていないキャラの誕生日は [config/sub_characters.yml](config/sub_characters.yml) と [config/stage.yml](config/stage.yml) を編集してください
 
 [docs/](docs/) の `ics` ファイルはCIでcommitされるので基本的に手動変更不要です。
